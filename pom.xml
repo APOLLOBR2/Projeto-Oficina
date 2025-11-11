@@ -10,4 +10,5 @@
         <maven.compiler.release>24</maven.compiler.release>
         <exec.mainClass>com.mycompany.projetofinal.Projetofinal</exec.mainClass>
     </properties>
+    <name>Projeto-Oficina</name>
 </project>
